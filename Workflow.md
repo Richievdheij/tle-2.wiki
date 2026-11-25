@@ -19,10 +19,10 @@ flowchart LR
 | **Code Review** | Pull request into `develop` is open, the other teammate reviews the code | The developer, when the pull request is ready for review |
 | **Testing** | Code review passed, the tester checks the acceptance criteria on the branch | The reviewer, after approving the pull request |
 | **Approved** | Tested and accepted, the pull request may be merged | The tester |
-| **Done** | Merged into `develop` and meets the _Definition of Done_ | Automatic when the pull request merges and closes the issue |
+| **Done** | Merged into `develop` and meets the _Definition of Done_ | The developer, right after merging. The issue then closes itself |
 
 > [!IMPORTANT]
-> Testing happens on the **feature branch**, before merging. Switch to the branch, the git hooks run `make update`, and open the site through Herd (`make status` shows the URL). Only work on _Approved_ gets merged into `develop`. Does the tester find a problem? The item goes back to _In Progress_ with a comment that says what fails.
+> Testing happens on the **feature branch**, before merging. Switch to the branch, the git hooks run `make update`, and open the site through Herd (`make status` shows the URL). Only work on _Approved_ gets merged into `develop`, and right after the merge you move the issue to _Done_. Does the tester find a problem? The item goes back to _In Progress_ with a comment that says what fails.
 
 > [!TIP]
 > Stuck? **Do not** move the item back. Keep its status, add the `blocked` label and write a comment with **what** or **who** unblocks it.
@@ -43,11 +43,14 @@ These run on the board without any action:
 |:--|:--|
 | An open issue is created in tle-2 | It is added to the board, status `Backlog` |
 | A pull request is linked to an issue | Status becomes `In Progress` |
-| An issue is closed or a pull request is merged | Status becomes `Done` |
+| An issue is closed | Status becomes `Done` |
 | Status is set to `Done` | The issue is closed |
 | An item is reopened | Status becomes `Backlog` |
 | A sub-issue is created | It is added to the board too |
 | An item has been closed for two weeks | It is archived |
+
+> [!WARNING]
+> `main` is the default branch of tle-2, and GitHub only closes an issue through `Closes #12` when a pull request merges into the **default** branch. A merge into `develop` therefore does **not** close the issue or move the card. Move it to _Done_ yourself after merging; the issue closes automatically. `Closes #12` is still worth writing: it links the pull request to the issue.
 
 > [!NOTE]
 > The board also has _Code review approved_ (to `Testing`) and _Code changes requested_ (to `In Progress`). GitHub only runs these on **pull request** cards. The board tracks **issues**, so you move the issue between _Code Review_, _Testing_ and _Approved_ yourself.
