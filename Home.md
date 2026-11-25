@@ -1,33 +1,33 @@
-# TLE2 handbook
+# Handboek TLE2
 
-This wiki describes **how the work on TLE2 is planned and tracked**: the project board, the statuses, how to write an issue and how a change travels from a branch to `develop`. How the code itself is set up lives next to the code, in the repository.
+Deze wiki beschrijft **hoe we het werk aan TLE2 plannen en bijhouden**: het projectbord, de statussen, hoe je een issue schrijft en hoe een wijziging van een branch in `develop` terechtkomt. Hoe de code zelf in elkaar zit, staat bij de code in de repository.
 
 > [!NOTE]
-> New on the project? Read **[[Getting Started]]** first, then **[[Workflow]]**.
+> Nieuw in het project? Lees eerst **[[Aan de slag]]** en daarna **[[Werkwijze]]**.
 
-## What is where
+## Wat staat waar
 
-| Part | What it does | Where |
+| Onderdeel | Waarvoor | Waar |
 |:--|:--|:--|
-| **Project board** | Every piece of work, with status, story points, sprint and roadmap | [TLE2 board](https://github.com/users/Richievdheij/projects/6) |
-| **Repository** | Code, issue forms, pull request template and labels | [Richievdheij/tle-2](https://github.com/Richievdheij/tle-2) |
-| **README** | Local setup with Herd, everyday commands, authentication, styling | [README](https://github.com/Richievdheij/tle-2#readme) |
-| **docs/** | Branching model, data model (ERD) and the toolchain decisions | [docs](https://github.com/Richievdheij/tle-2/tree/develop/docs) |
-| **Design** | The TLE2 Styleguide and the page designs | Figma |
-| **This wiki** | How we work together, and why | You are here |
+| **Projectbord** | Al het werk, met status, story points, sprint en roadmap | [TLE2-bord](https://github.com/users/Richievdheij/projects/6) |
+| **Repository** | Code, issue forms, pull request template en labels | [Richievdheij/tle-2](https://github.com/Richievdheij/tle-2) |
+| **README** | Lokaal opzetten met Herd, dagelijkse commando's, inloggen en styling | [README](https://github.com/Richievdheij/tle-2#readme) |
+| **docs/** | Het branchmodel, het datamodel (ERD) en de keuzes achter de toolchain | [docs](https://github.com/Richievdheij/tle-2/tree/develop/docs) |
+| **Design** | De TLE2 Styleguide en de paginaontwerpen | Figma |
+| **Deze wiki** | Hoe we samenwerken, en waarom | Je bent hier |
 
-## Pages
+## Pagina's
 
-| Page | Read it when |
+| Pagina | Lees hem als |
 |:--|:--|
-| [[Getting Started]] | You join the project or set up a new laptop |
-| [[Workflow]] | You want to know how work moves from idea to done |
-| [[Board and Fields]] | You are unsure what a field, view or label means |
-| [[Writing Issues]] | You create or edit an issue |
-| [[Git Conventions]] | You create a branch, commit or pull request |
+| [[Aan de slag]] | Je bij het project komt of een nieuwe laptop instelt |
+| [[Werkwijze]] | Je wilt weten hoe werk van idee naar klaar gaat |
+| [[Bord en velden]] | Je niet zeker weet wat een veld, view of label betekent |
+| [[Issues schrijven]] | Je een issue aanmaakt of aanpast |
+| [[Git-afspraken]] | Je een branch, commit of pull request maakt |
 
-## The three rules
+## De drie regels
 
-1. **If it is not on the board, it is not planned.** Every piece of work is an issue in tle-2.
-2. **Finish before you start.** Review, test and merge what is already moving before you pick up something new.
-3. **Done means merged.** An item only moves to _Done_ when it is merged into `develop` and meets the [Definition of Done](Workflow#definition-of-done).
+1. **Staat het niet op het bord, dan is het niet gepland.** Al het werk is een issue in tle-2.
+2. **Maak af voordat je begint.** Review, test en merge eerst wat al loopt, en pak pas daarna iets nieuws op.
+3. **Klaar betekent gemerged.** Een item gaat pas naar _Done_ als het in `develop` zit en voldoet aan de [Definition of Done](Werkwijze#definition-of-done).
