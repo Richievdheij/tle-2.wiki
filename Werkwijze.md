@@ -15,13 +15,16 @@ flowchart LR
 
 | Status | Betekenis | Wie zet het hier |
 |:--|:--|:--|
-| **Backlog** | Geaccepteerd, maar nog niet in een sprint gepland | Automatisch zodra er een issue in tle-2 wordt aangemaakt |
-| **Ready for Development** | Voldoet aan de _Definition of Ready_ en staat in een sprint | Jij, tijdens de sprintplanning |
+| **Backlog** | Nieuw en nog niet geaccepteerd. Elk nieuw item komt hier binnen | Automatisch zodra er een issue in tle-2 wordt aangemaakt |
+| **Ready for Development** | Geaccepteerd: voldoet aan de _Definition of Ready_. Het veld _Sprint_ bepaalt wanneer het wordt opgepakt | Jullie samen, tijdens de refinement |
 | **In Progress** | Wordt gebouwd op een `feature/`- of `fix/`-branch | Degene die het oppakt, of automatisch zodra er een pull request aan gekoppeld wordt |
 | **Code Review** | De pull request naar `develop` staat open en je teamgenoot bekijkt de code | De bouwer, als de pull request klaar is voor review |
 | **Testing** | De code review is goedgekeurd en de tester controleert de acceptatiecriteria op de branch | De reviewer, nadat hij de pull request heeft goedgekeurd |
 | **Approved** | Getest en goedgekeurd, de pull request mag gemerged worden | De tester |
 | **Done** | Gemerged in `develop` en voldoet aan de _Definition of Done_ | De bouwer, direct na het mergen. De issue sluit dan vanzelf |
+
+> [!NOTE]
+> **Backlog** is de inbox: alles wat misschien gedaan wordt. Een item naar **Ready for Development** zetten is het moment dat het geaccepteerd wordt. Bij de sprintplanning vul je de _Sprint_ in, en daarmee bepaal je wanneer.
 
 > [!IMPORTANT]
 > Testen gebeurt op de **feature-branch**, vóór het mergen. Schakel over naar de branch, de git hooks draaien dan `make update`, en open de site via Herd (`make status` laat de URL zien). Alleen werk dat op _Approved_ staat wordt gemerged in `develop`, en direct daarna zet je de issue op _Done_. Vindt de tester een probleem? Dan gaat het item terug naar _In Progress_, met een comment waarin staat wat er misgaat.
@@ -67,7 +70,6 @@ Een item mag naar **Ready for Development** als:
 - [ ] **Story Points**, **Priority** en **MoSCoW** zijn ingevuld
 - [ ] Het **5 story points of minder** is, zodat het in één sprint van een week past; alles wat groter is, splits je eerst op in sub-issues
 - [ ] Niets het blokkeert
-- [ ] Het in een **Sprint** gepland staat
 
 ## Definition of Done
 
@@ -89,7 +91,7 @@ Een sprint duurt **één week** en begint op maandag.
 
 | Moment | Wat je doet |
 |:--|:--|
-| **Sprintplanning**, maandag | Kijk naar het gemiddelde van _Velocity per Sprint_ onder Insights. Pak ongeveer zoveel story points uit de _Product Backlog_, check de Definition of Ready, vul het veld _Sprint_ in en zet de items op _Ready for Development_ |
+| **Sprintplanning**, maandag | Kijk naar het gemiddelde van _Velocity per Sprint_ onder Insights. Pak ongeveer zoveel story points uit _Ready for Development_ en vul bij die items het veld _Sprint_ in |
 | **Elke werkdag** | Open het _Sprint Board_ en werk van rechts naar links: merge wat op _Approved_ staat, test wat in _Testing_ staat, review wat in _Code Review_ staat, ga verder met _In Progress_, en pak pas daarna iets nieuws uit _Ready for Development_ |
-| **Refinement**, één keer per sprint | Loop de _Product Backlog_ door: sluit wat niet meer nodig is, geef story points, vul acceptatiecriteria aan en zet de rest op volgorde |
+| **Refinement**, één keer per sprint | Loop alles op _Backlog_ door: geef story points, vul acceptatiecriteria aan, zet wat aan de Definition of Ready voldoet op _Ready for Development_ (geaccepteerd), sluit wat niet meer nodig is en zet de rest op volgorde |
 | **Einde van de sprint**, vrijdag | Sprint review: bekijk wat naar _Done_ is gegaan en beslis of `develop` naar `main` gaat. Retrospective: spreek één ding af dat beter kan. Zet wat niet af is in de volgende sprint |
