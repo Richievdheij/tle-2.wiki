@@ -92,5 +92,5 @@ A page or component issue links the frame in Figma, not a screenshot of it: the 
 | Write | Effect |
 |:--|:--|
 | `#12` | Links issue or pull request 12 |
-| `Closes #12` in a pull request | Closes issue 12 when the pull request is merged into `develop`, the board moves it to _Done_ |
+| `Closes #12` in a pull request | Links the pull request to issue 12, which moves the issue to _In Progress_. It does not close it on a merge into `develop`, see [[Workflow]] |
 | `@login` | Notifies that person, so only when needed |
