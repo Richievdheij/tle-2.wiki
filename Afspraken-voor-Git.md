@@ -1,4 +1,4 @@
-# Git-afspraken
+# Afspraken voor Git
 
 De afspraken voor branches, commits en pull requests in tle-2. Het branchmodel zelf, en waarom het zo is, staat in [docs/branching.md](https://github.com/Richievdheij/tle-2/blob/develop/docs/branching.md) (Engels). Deze pagina is de korte versie, plus hoe het samenhangt met het bord.
 
