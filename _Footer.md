@@ -1,1 +1,1 @@
-_Something unclear or outdated? Fix it on this page; the wiki is part of the work._
+_Is iets onduidelijk of verouderd? Pas het aan op deze pagina; de wiki hoort bij het werk._
