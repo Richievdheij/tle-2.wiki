@@ -38,7 +38,7 @@ In de [README](https://github.com/Richievdheij/tle-2/blob/develop/README.md) sta
 
 ## 4. Je eerste issue
 
-1. Open het _Sprint Board_ en pak een item uit _Ready for Development_. Staat daar niets? Vraag bij de refinement welk item uit de _Product Backlog_ als volgende aan de beurt is.
+1. Open het _Sprint Board_ en pak een item uit _Ready for Development_. Staat daar niets? Dan is er voor deze sprint niets meer geaccepteerd: bespreek samen welk item uit _Backlog_ als volgende geaccepteerd en ingepland wordt.
 2. Wijs het aan jezelf toe en zet het op _In Progress_.
 3. `git switch develop && git pull`, daarna `git switch -c feature/<korte-naam>`.
 4. Bouw het. Zichtbare tekst in het Engels via `__('…')`, styling met de tokens en Blade components van de TLE2 Styleguide.
