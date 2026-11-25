@@ -24,7 +24,7 @@ Deze wiki beschrijft **hoe we het werk aan TLE2 plannen en bijhouden**: het proj
 | [[Werkwijze]] | Je wilt weten hoe werk van idee naar klaar gaat |
 | [[Bord en velden]] | Je niet zeker weet wat een veld, view of label betekent |
 | [[Issues schrijven]] | Je een issue aanmaakt of aanpast |
-| [[Git-afspraken]] | Je een branch, commit of pull request maakt |
+| [[Afspraken voor Git]] | Je een branch, commit of pull request maakt |
 
 ## De drie regels
 
