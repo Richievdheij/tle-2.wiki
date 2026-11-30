@@ -29,6 +29,6 @@ Je hebt PHP 8.4, Node 24 en MySQL 8.4 nodig. De dagelijkse commando's en wat je 
 1. Open het _Sprint Board_ en pak een item uit _Ready for Development_. Staat daar niets? Dan is er voor deze sprint niets meer geaccepteerd: bespreek samen welk item uit _Backlog_ als volgende geaccepteerd en ingepland wordt.
 2. Wijs het aan jezelf toe en zet het op _In Progress_.
 3. `git switch develop && git pull`, daarna `git switch -c feature/<korte-naam>`.
-4. Bouw het. Zichtbare tekst in het Engels via `__('…')`, styling met de tokens en Blade components van de TLE2 Styleguide.
+4. Bouw het. Zichtbare tekst schrijf je gewoon in het Engels, styling met de tokens en Blade components van de TLE2 Styleguide.
 5. Push je branch, open een pull request naar `develop` en ga verder volgens [[Afspraken voor Git#pull-requests]].
 

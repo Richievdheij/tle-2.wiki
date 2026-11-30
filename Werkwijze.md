@@ -81,7 +81,6 @@ Een item mag naar **Done** als:
 - [ ] De code is via een pull request naar `develop` gegaan.
 - [ ] Er staan geen `dd()`, `dump()`, `console.log` of uitgecommentarieerde code meer in.
 - [ ] Er staan geen wachtwoorden, keys of persoonsgegevens in de code.
-- [ ] Zichtbare tekst gaat via `__('…')`.
 
 **Review**
 
