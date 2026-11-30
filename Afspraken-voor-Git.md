@@ -44,15 +44,15 @@ chore(deps): update vite to patch a security advisory
 | `revert` | Een eerdere commit terugdraaien |
 
 > [!NOTE]
-> De commit-msg hook en `make commit-messages` **waarschuwen** bij een bericht dat anders geschreven is, maar blokkeren het nooit. Er komt geen `Co-authored-by`-regel van een AI-tool in: de ontwikkelaar is altijd de auteur van elke commit.
+> De commit-msg hook en `composer commit-messages` **waarschuwen** bij een bericht dat anders geschreven is, maar blokkeren het nooit. Er komt geen `Co-authored-by`-regel van een AI-tool in: de ontwikkelaar is altijd de auteur van elke commit.
 
 ## Voordat je pusht
 
 ```shell
-make verify
+composer verify
 ```
 
-Dit draait in een paar seconden alle checks uit CI die geen database nodig hebben, en de pre-push hook doet het ook automatisch. Een rode check noemt het commando dat het oplost, meestal `make format`. Zet een check nooit uit; los het op in de code of in de regel. De checks en de redenen erachter staan in [docs/toolchain.md](https://github.com/Richievdheij/tle-2/blob/develop/docs/toolchain.md) (Engels).
+De pre-push hook draait dit ook automatisch. Een rode check noemt het commando dat het oplost, meestal `composer format`. Zet een check nooit uit; los het op in de code of in de regel. De checks en de redenen erachter staan in [docs/toolchain.md](https://github.com/Richievdheij/tle-2/blob/develop/docs/toolchain.md) (Engels).
 
 ## Pull requests
 
@@ -63,7 +63,7 @@ Dit draait in een paar seconden alle checks uit CI die geen database nodig hebbe
 5. Je teamgenoot reviewt en keurt de pull request goed, en zet de issue op _Testing_. Wijzigingen nodig? Dan gaat hij terug naar _In Progress_.
 6. De tester schakelt over naar de branch, opent de site via Herd en volgt de stappen. Werkt alles? Dan gaat de issue naar _Approved_.
 7. Merge pas als de issue op _Approved_ staat en CI groen is. Houd de merge commit.
-8. Zet de issue op **_Done_**: een merge in `develop` sluit hem niet, omdat `main` de default branch is. Het bord sluit de issue dan.
+8. Zet de issue zelf op **_Done_**, want een merge in `develop` sluit hem niet.
 9. Verwijder de branch.
 
 > [!IMPORTANT]

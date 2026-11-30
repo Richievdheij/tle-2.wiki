@@ -1,6 +1,6 @@
 # Bord en velden
 
-Op het [TLE2-bord](https://github.com/users/Richievdheij/projects/6) staat elke issue van [tle-2](https://github.com/Richievdheij/tle-2). Het bord is een kopie van het [Project Board · Template](https://github.com/users/Richievdheij/projects/5), dus het heeft dezelfde velden en views als elk ander project. De namen op het bord zijn Engels; hieronder staat wat ze betekenen.
+Op het [TLE2-bord](https://github.com/users/Richievdheij/projects/6) staat elke issue van [tle-2](https://github.com/Richievdheij/tle-2). De namen op het bord zijn Engels; hieronder staat wat ze betekenen.
 
 ## Velden
 
@@ -68,7 +68,7 @@ _Priority_ zegt **wanneer**, _MoSCoW_ zegt **of** het nodig is voor de opleverin
 
 ## Labels
 
-Labels zeggen **wat voor soort** werk het is; velden zeggen **waar het staat**. De issue forms zetten het type-label er automatisch op. De standaardlabels van GitHub (`bug`, `documentation`, `enhancement`, `question`) bestaan nog, maar gebruik de `type: …`-labels.
+Labels zeggen **wat voor soort** werk het is; velden zeggen **waar het staat**. De issue forms zetten het type-label er automatisch op.
 
 | Label | Betekenis |
 |:--|:--|
@@ -81,7 +81,6 @@ Labels zeggen **wat voor soort** werk het is; velden zeggen **waar het staat**. 
 | `accessibility` | Iets waar mensen met een beperking last van hebben |
 | `blocked` | Kan niet verder, in de laatste comment staat waarom |
 | `needs info` | Wacht op informatie van degene die het meldde |
-| `good first issue` / `help wanted` | Geschikt om mee te beginnen / extra hulp welkom |
 | `duplicate` / `invalid` / `wontfix` | Gesloten zonder het werk te doen, met de reden erbij |
 
 ## Handige filters
@@ -91,10 +90,6 @@ Typ deze in de filterbalk van een view:
 ```text
 assignee:@me sprint:@current                     mijn werk deze sprint
 label:blocked                                    alles wat vastzit
-priority:"P0 Critical","P1 High" -status:Done    hoge priority en nog open
-moscow:"Must Have" -status:Done                  must haves die nog open staan
-label:"type: bug" -status:Done                   open bugs
 no:assignee status:"Ready for Development"       klaar om op te pakken, nog niemand op
 no:story-points -status:Done                     moet nog geschat worden
-sprint:@next                                     gepland voor volgende sprint
 ```
