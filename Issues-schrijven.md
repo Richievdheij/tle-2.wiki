@@ -7,7 +7,7 @@ Issues in tle-2 schrijf je in het **Engels**, net als het platform en de issue f
 | Formulier | Gebruik het voor | Stijl van de titel | Voorbeeld |
 |:--|:--|:--|:--|
 | 🧱 **Epic** | Een doel van een paar weken, opgedeeld in sub-issues | De uitkomst als zelfstandig naamwoord | _Event registration_ |
-| ✨ **Feature** | Nieuwe functionaliteit, als user story | Wat de gebruiker kan doen | _Sign up for an event without an account_ |
+| ✨ **User story** | Nieuwe functionaliteit voor de gebruiker | Wat de gebruiker kan doen | _Sign up for an event without an account_ |
 | 🔧 **Task** | Concreet werk zonder directe waarde voor de gebruiker, met een vaste **owner** en **deadline** | Begint met een werkwoord | _Add the events migration_ |
 | 🐞 **Bug** | Iets werkt anders dan bedoeld | Wat er misgaat, en waar | _Donation total counts pending payments_ |
 | 🔍 **Research** | Een vraag die je binnen een vaste tijd beantwoordt | De vraag of het onderwerp | _Choose a payment provider for donations_ |
@@ -33,7 +33,7 @@ Geen `[BUG]` of `Feature:` voor de titel: het label zegt dat al.
 Schrijf acceptatiecriteria als _Given · When · Then_:
 
 ```markdown
-- [ ] **Given** an event is full **when** I open it **then** I see _Full_ and cannot sign up
+- [ ] Given an event is full, when I open it, then I see _Full_ and cannot sign up
 ```
 
 ## Ontwerpen
