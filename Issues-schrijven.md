@@ -45,5 +45,4 @@ Een issue over een pagina of component linkt naar het frame in Figma, niet naar 
 | Schrijf | Effect |
 |:--|:--|
 | `#12` | Linkt naar issue of pull request 12 |
-| `Closes #12` in een pull request | Koppelt de pull request aan issue 12, en de issue gaat naar _In Progress_ |
 | `@login` | Stuurt die persoon een melding, dus alleen als het nodig is |

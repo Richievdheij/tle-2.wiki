@@ -17,7 +17,7 @@ flowchart LR
 |:--|:--|:--|
 | **Backlog** | Nieuw en nog niet geaccepteerd. Elk nieuw item komt hier binnen | Automatisch zodra er een issue in tle-2 wordt aangemaakt |
 | **Ready for Development** | Geaccepteerd: voldoet aan de _Definition of Ready_. Het veld _Sprint_ bepaalt wanneer het wordt opgepakt | Jullie samen, tijdens de refinement |
-| **In Progress** | Wordt gebouwd op een `feature/`- of `fix/`-branch | Degene die het oppakt, of automatisch zodra er een pull request aan gekoppeld wordt |
+| **In Progress** | Wordt gebouwd op een `feature/`- of `fix/`-branch | Degene die het oppakt |
 | **Code Review** | De pull request naar `develop` staat open en je teamgenoot bekijkt de code | De bouwer, als de pull request klaar is voor review |
 | **Testing** | De code review is goedgekeurd en de tester controleert de acceptatiecriteria op de branch | De reviewer, na het goedkeuren van de pull request |
 | **Approved** | Getest en goedgekeurd, de pull request mag gemerged worden | De tester |
@@ -43,7 +43,7 @@ Deze gaan vanzelf op het bord:
 | Wanneer | Dan |
 |:--|:--|
 | Er wordt een open issue in tle-2 aangemaakt | Het komt op het bord, met status `Backlog` |
-| Een pull request wordt aan een issue gekoppeld | De status wordt `In Progress` |
+| Een pull request wordt met de hand aan een issue gekoppeld (onder _Development_) | De status wordt `In Progress` |
 | Een issue wordt gesloten | De status wordt `Done` |
 | De status wordt `Done` | De issue wordt gesloten |
 | Een item wordt heropend | De status wordt `Backlog` |
@@ -51,7 +51,7 @@ Deze gaan vanzelf op het bord:
 | Een item is twee weken gesloten | Het wordt gearchiveerd |
 
 > [!WARNING]
-> Een merge in `develop` sluit de issue **niet**, omdat `main` de default branch is. Zet de issue na het mergen zelf op _Done_, dan sluit hij vanzelf.
+> `main` is de default branch. Daardoor koppelt `Closes #12` een pull request naar `develop` **niet** aan de issue, en sluit een merge in `develop` de issue ook niet. Koppel de pull request met de hand onder _Development_, en zet de issue na het mergen zelf op _Done_, dan sluit hij vanzelf.
 
 ## Definition of Ready
 

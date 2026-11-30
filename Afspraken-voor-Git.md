@@ -57,7 +57,7 @@ De pre-push hook draait dit ook automatisch. Een rode check noemt het commando d
 ## Pull requests
 
 1. Push de branch en open een pull request naar **`develop`**, nooit naar `main`. Open hem vroeg als **draft** als je feedback wilt.
-2. Vul de template in, ook de **stappen voor de tester** en **AI usage** (welke tool en waarvoor, of _None_), en schrijf `Closes #<issue>` zodat de pull request aan de issue gekoppeld is.
+2. Vul de template in, ook de **stappen voor de tester** en **AI usage** (welke tool en waarvoor, of _None_), en schrijf het issuenummer erbij (`#<issue>`). Koppel de pull request daarna **met de hand** aan de issue: rechts in de pull request, onder **Development**, kies je de issue. `Closes #` doet dat niet, omdat de pull request naar `develop` gaat en niet naar `main`.
 3. Houd hem klein: één issue, één pull request.
 4. Klaar? Zet hem op **Ready for review** en zet de issue op _Code Review_.
 5. Je teamgenoot reviewt en keurt de pull request goed, en zet de issue op _Testing_. Wijzigingen nodig? Dan gaat hij terug naar _In Progress_.
