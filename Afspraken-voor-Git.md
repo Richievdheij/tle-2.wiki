@@ -8,15 +8,15 @@ De afspraken voor branches, commits en pull requests in tle-2. Het branchmodel z
 
 | Branch | Gemaakt vanaf | Gemerged in | Voorbeeld |
 |:--|:--|:--|:--|
-| `feature/<korte-naam>` | `develop` | `develop` | `feature/event-registration` |
-| `fix/<korte-naam>` | `develop` | `develop` | `fix/donation-total` |
-| `hotfix/<korte-naam>` | `main` | `main` **en** `develop` | `hotfix/session-driver` |
+| `feature/<issue>` | `develop` | `develop` | `feature/12` |
+| `fix/<issue>` | `develop` | `develop` | `fix/27` |
+| `hotfix/<issue>` | `main` | `main` **en** `develop` | `hotfix/31` |
 
-Kleine letters, streepjes, geen spaties, in het Engels. Houd een branch zo klein dat hij binnen een paar dagen gemerged kan worden.
+Na de slash komt het nummer van de issue, zonder `#`. Zo zie je aan elke branch meteen bij welke kaart hij hoort. Houd een branch zo klein dat hij binnen een paar dagen gemerged kan worden.
 
 ```shell
 git switch develop && git pull
-git switch -c feature/event-registration
+git switch -c feature/12
 ```
 
 ## Commits
