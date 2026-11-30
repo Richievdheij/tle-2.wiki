@@ -60,9 +60,9 @@ De pre-push hook draait dit ook automatisch. Een rode check noemt het commando d
 2. Vul de template in, ook de **stappen voor de tester** en **AI usage** (welke tool en waarvoor, of _None_), en schrijf het issuenummer erbij (`#<issue>`). Koppel de pull request daarna **met de hand** aan de issue: rechts in de pull request, onder **Development**, kies je de issue. `Closes #` doet dat niet, omdat de pull request naar `develop` gaat en niet naar `main`.
 3. Houd hem klein: één issue, één pull request.
 4. Klaar? Zet hem op **Ready for review** en zet de issue op _Code Review_.
-5. Je teamgenoot reviewt en keurt de pull request goed, en zet de issue op _Testing_. Wijzigingen nodig? Dan gaat hij terug naar _In Progress_.
+5. **@CaspervGameren** staat er standaard op als reviewer. Minstens één teamgenoot moet de pull request goedkeuren, anders kan hij niet gemerged worden. Wie goedkeurt, zet de issue op _Testing_. Wijzigingen nodig? Dan gaat hij terug naar _In Progress_.
 6. De tester schakelt over naar de branch, opent de site via Herd en volgt de stappen. Werkt alles? Dan gaat de issue naar _Approved_.
-7. Merge pas als de issue op _Approved_ staat en CI groen is. Houd de merge commit.
+7. Merge pas als de issue op _Approved_ staat. Houd de merge commit.
 8. Zet de issue zelf op **_Done_**, want een merge in `develop` sluit hem niet.
 9. Verwijder de branch.
 
@@ -71,7 +71,7 @@ De pre-push hook draait dit ook automatisch. Een rode check noemt het commando d
 
 ## Releasen naar main
 
-Is `develop` het waard om uit te brengen, bijvoorbeeld voor een demo of een inlevermoment, open dan één pull request van `develop` naar `main` en merge die als CI groen is. GitHub leest de issue forms en de pull request template uit `main`, dus wijzigingen in `.github/` zie je pas na een release.
+Is `develop` het waard om uit te brengen, bijvoorbeeld voor een demo of een inlevermoment, open dan één pull request van `develop` naar `main` en merge die als CI groen is. Alleen deze pull request draait de checks van CI; naar `develop` doet de pre-push hook dat met `composer verify`. GitHub leest de issue forms en de pull request template uit `main`, dus wijzigingen in `.github/` zie je pas na een release.
 
 ## Samen op één branch
 

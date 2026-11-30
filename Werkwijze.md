@@ -18,7 +18,7 @@ flowchart LR
 | **Backlog** | Nieuw en nog niet geaccepteerd. Elk nieuw item komt hier binnen | Automatisch zodra er een issue in tle-2 wordt aangemaakt |
 | **Ready for Development** | Geaccepteerd: voldoet aan de _Definition of Ready_. Het veld _Sprint_ bepaalt wanneer het wordt opgepakt | Jullie samen, tijdens de refinement |
 | **In Progress** | Wordt gebouwd op een `feature/`- of `fix/`-branch | Degene die het oppakt |
-| **Code Review** | De pull request naar `develop` staat open en je teamgenoot bekijkt de code | De bouwer, als de pull request klaar is voor review |
+| **Code Review** | De pull request naar `develop` staat open en een teamgenoot bekijkt de code; @CaspervGameren staat er standaard op | De bouwer, als de pull request klaar is voor review |
 | **Testing** | De code review is goedgekeurd en de tester controleert de acceptatiecriteria op de branch | De reviewer, na het goedkeuren van de pull request |
 | **Approved** | Getest en goedgekeurd, de pull request mag gemerged worden | De tester |
 | **Done** | Gemerged in `develop` en voldoet aan de _Definition of Done_ | De bouwer, direct na het mergen. De issue sluit dan vanzelf |
