@@ -8,7 +8,7 @@ Issues in tle-2 schrijf je in het **Engels**, net als het platform en de issue f
 |:--|:--|:--|:--|
 | 🧱 **Epic** | Een doel van een paar weken, opgedeeld in sub-issues | De uitkomst als zelfstandig naamwoord | _Event registration_ |
 | ✨ **Feature** | Nieuwe functionaliteit, als user story | Wat de gebruiker kan doen | _Sign up for an event without an account_ |
-| 🔧 **Task** | Concreet werk zonder directe waarde voor de gebruiker | Begint met een werkwoord | _Add the events migration_ |
+| 🔧 **Task** | Concreet werk zonder directe waarde voor de gebruiker, met een vaste **owner** en **deadline** | Begint met een werkwoord | _Add the events migration_ |
 | 🐞 **Bug** | Iets werkt anders dan bedoeld | Wat er misgaat, en waar | _Donation total counts pending payments_ |
 | 🔍 **Research** | Een vraag die je binnen een vaste tijd beantwoordt | De vraag of het onderwerp | _Choose a payment provider for donations_ |
 | 📝 **Docs** | Documentatie, verslag of handleiding | Wat er beschreven wordt | _Describe the roles in the ERD_ |
