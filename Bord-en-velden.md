@@ -1,6 +1,6 @@
 # Bord en velden
 
-Op het [TLE2-bord](https://github.com/users/Richievdheij/projects/6) staat elke issue van [tle-2](https://github.com/Richievdheij/tle-2). De namen op het bord zijn Engels; hieronder staat wat ze betekenen.
+Op het [OceanCleanse-bord](https://github.com/users/Richievdheij/projects/6) staat elke issue van [tle-2](https://github.com/Richievdheij/tle-2). De namen op het bord zijn Engels; hieronder staat wat ze betekenen.
 
 ## Velden
 

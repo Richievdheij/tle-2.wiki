@@ -1,6 +1,6 @@
-# Handboek TLE2
+# Handboek OceanCleanse
 
-Deze wiki beschrijft **hoe we het werk aan TLE2 plannen en bijhouden**: het projectbord, de statussen, hoe je een issue schrijft en hoe een wijziging van een branch in `develop` terechtkomt. Hoe de code zelf in elkaar zit, staat bij de code in de repository.
+Deze wiki beschrijft **hoe we het werk aan OceanCleanse plannen en bijhouden**: het projectbord, de statussen, hoe je een issue schrijft en hoe een wijziging van een branch in `develop` terechtkomt. Hoe de code zelf in elkaar zit, staat bij de code in de repository.
 
 > [!NOTE]
 > Nieuw in het project? Lees eerst **[[Aan de slag]]** en daarna **[[Werkwijze]]**.
@@ -9,11 +9,11 @@ Deze wiki beschrijft **hoe we het werk aan TLE2 plannen en bijhouden**: het proj
 
 | Onderdeel | Waarvoor | Waar |
 |:--|:--|:--|
-| **Projectbord** | Al het werk, met status, story points, sprint en roadmap | [TLE2-bord](https://github.com/users/Richievdheij/projects/6) |
+| **Projectbord** | Al het werk, met status, story points, sprint en roadmap | [OceanCleanse-bord](https://github.com/users/Richievdheij/projects/6) |
 | **Repository** | Code, issue forms, pull request template en labels | [Richievdheij/tle-2](https://github.com/Richievdheij/tle-2) |
 | **README** | Lokaal opzetten met Herd, dagelijkse commando's, inloggen en styling | [README](https://github.com/Richievdheij/tle-2#readme) |
 | **docs/** | Het branchmodel, het datamodel (ERD) en de keuzes achter de toolchain | [docs](https://github.com/Richievdheij/tle-2/tree/develop/docs) |
-| **Design** | De TLE2 Styleguide en de paginaontwerpen | Figma |
+| **Design** | De OceanCleanse Styleguide en de paginaontwerpen | Figma |
 | **Deze wiki** | Hoe we samenwerken, en waarom | Je bent hier |
 
 ## Pagina's

@@ -7,8 +7,8 @@ Van een nieuwe laptop naar je eerste issue op het bord.
 | Wat | Hoe |
 |:--|:--|
 | **Repository** | Collaborator op [Richievdheij/tle-2](https://github.com/Richievdheij/tle-2) |
-| **Projectbord** | Collaborator met **Write**-rechten op het [TLE2-bord](https://github.com/users/Richievdheij/projects/6), zodat je kaarten kunt verschuiven |
-| **Figma** | Toegang tot de TLE2 Styleguide en de paginaontwerpen |
+| **Projectbord** | Collaborator met **Write**-rechten op het [OceanCleanse-bord](https://github.com/users/Richievdheij/projects/6), zodat je kaarten kunt verschuiven |
+| **Figma** | Toegang tot de OceanCleanse Styleguide en de paginaontwerpen |
 
 ## 2. Draai het lokaal
 
@@ -29,6 +29,6 @@ Je hebt PHP 8.4, Node 24 en MySQL 8.4 nodig. De dagelijkse commando's en wat je 
 1. Open het _Sprint Board_ en pak een item uit _Ready for Development_. Staat daar niets? Dan is er voor deze sprint niets meer geaccepteerd: bespreek samen welk item uit _Backlog_ als volgende geaccepteerd en ingepland wordt.
 2. Wijs het aan jezelf toe en zet het op _In Progress_.
 3. `git switch develop && git pull`, daarna `git switch -c feature/<issue>`, met het nummer van je issue, bijvoorbeeld `feature/12`.
-4. Bouw het. Zichtbare tekst schrijf je gewoon in het Engels, styling met de tokens en Blade components van de TLE2 Styleguide.
+4. Bouw het. Zichtbare tekst schrijf je gewoon in het Engels, styling met de tokens en Blade components van de OceanCleanse Styleguide.
 5. Push je branch, open een pull request naar `develop` en ga verder volgens [[Afspraken voor Git#pull-requests]].
 
