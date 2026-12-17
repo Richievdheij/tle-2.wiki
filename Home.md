@@ -1,33 +1,33 @@
-# Handboek OceanCleanse
+# OceanCleanse handbook
 
-Deze wiki beschrijft **hoe we het werk aan OceanCleanse plannen en bijhouden**: het projectbord, de statussen, hoe je een issue schrijft en hoe een wijziging van een branch in `develop` terechtkomt. Hoe de code zelf in elkaar zit, staat bij de code in de repository.
+This wiki describes **how we plan and track the work on OceanCleanse**: the project board, the statuses, how to write an issue and how a change gets from a branch into `develop`. How the code itself works is described next to the code, in the repository.
 
 > [!NOTE]
-> Nieuw in het project? Lees eerst **[[Aan de slag]]** en daarna **[[Werkwijze]]**.
+> New to the project? Read **[[Getting started]]** first, then **[[Way of working]]**.
 
-## Wat staat waar
+## What is where
 
-| Onderdeel | Waarvoor | Waar |
+| Part | What for | Where |
 |:--|:--|:--|
-| **Projectbord** | Al het werk, met status, story points, sprint en roadmap | [OceanCleanse-bord](https://github.com/users/Richievdheij/projects/6) |
-| **Repository** | Code, issue forms, pull request template en labels | [Richievdheij/tle-2](https://github.com/Richievdheij/tle-2) |
-| **README** | Lokaal opzetten met Herd, dagelijkse commando's, inloggen en styling | [README](https://github.com/Richievdheij/tle-2#readme) |
-| **docs/** | Het branchmodel, het datamodel (ERD) en de keuzes achter de toolchain | [docs](https://github.com/Richievdheij/tle-2/tree/develop/docs) |
-| **Design** | De OceanCleanse Styleguide en de paginaontwerpen | Figma |
-| **Deze wiki** | Hoe we samenwerken, en waarom | Je bent hier |
+| **Project board** | All the work, with status, story points, sprint and roadmap | [OceanCleanse board](https://github.com/users/Richievdheij/projects/6) |
+| **Repository** | Code, issue forms, pull request template and labels | [Richievdheij/tle-2](https://github.com/Richievdheij/tle-2) |
+| **README** | Installation, everyday commands, deployment and edge cases | [README](https://github.com/Richievdheij/tle-2#readme) |
+| **docs/** | The branching model, the data model (ERD), the policies and the choices behind the toolchain | [docs](https://github.com/Richievdheij/tle-2/tree/develop/docs) |
+| **Design** | The OceanCleanse Styleguide and the page designs | Figma |
+| **This wiki** | How we work together, and why | You are here |
 
-## Pagina's
+## Pages
 
-| Pagina | Lees hem als |
+| Page | Read it when |
 |:--|:--|
-| [[Aan de slag]] | Je bij het project komt of een nieuwe laptop instelt |
-| [[Werkwijze]] | Je wilt weten hoe werk van idee naar klaar gaat |
-| [[Bord en velden]] | Je niet zeker weet wat een veld, view of label betekent |
-| [[Issues schrijven]] | Je een issue aanmaakt of aanpast |
-| [[Afspraken voor Git]] | Je een branch, commit of pull request maakt |
+| [[Getting started]] | You join the project or set up a new laptop |
+| [[Way of working]] | You want to know how work gets from idea to done |
+| [[Board and fields]] | You are not sure what a field, view or label means |
+| [[Writing issues]] | You create or change an issue |
+| [[Git agreements]] | You make a branch, commit or pull request |
 
-## De drie regels
+## The three rules
 
-1. **Staat het niet op het bord, dan is het niet gepland.** Al het werk is een issue in tle-2.
-2. **Maak af voordat je begint.** Review, test en merge eerst wat al loopt, en pak pas daarna iets nieuws op.
-3. **Klaar betekent gemerged.** Een item gaat pas naar _Done_ als het in `develop` zit en voldoet aan de [Definition of Done](Werkwijze#definition-of-done).
+1. **If it is not on the board, it is not planned.** All work is an issue in tle-2.
+2. **Finish before you start.** Review, test and merge what is already in progress, and only then pick up something new.
+3. **Done means merged.** An item only goes to _Done_ when it is in `develop` and meets the [Definition of Done](Way-of-working#definition-of-done).
